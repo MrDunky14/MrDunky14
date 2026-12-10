@@ -16,7 +16,7 @@
 
 ## 👨‍💻 Systems Architecture & Engineering
 
-Second-Year B.Tech IT undergraduate at SLRTCE (Mumbai), focused on low-level systems engineering, GPU compute kernels (DirectX 12 / HLSL / CUDA), C++23 concurrency, and neuromorphic computing architectures. I build hardware-adjacent inference engines, high-performance graph memory substrates, and production AI incident environments.
+Second-Year B.Tech IT undergraduate at SLRTCE (Mumbai), focused on low-level systems engineering, GPU compute kernels (DirectX 12 / HLSL SM 6.2 / PyTorch), C++23 concurrency, and neuromorphic computing architectures. I build hardware-adjacent inference engines, high-performance graph memory substrates, and production AI incident environments.
 
 * 🧠 **Flagship GPU Systems:** [`MYELIN-SR`](https://github.com/MrDunky14/MYELIN-SR) — DirectX 12 1.58-bit ternary vs. native FP16 super-resolution engine (**8.60 ms / 116.3 FPS** at 1080p, **16.00 ms / 62.5 FPS** at 1440p on RTX 5050; verified 1-ULP PyTorch parity).
 * ⚡ **High-Performance Graph Store:** [`Engram-Core`](https://github.com/MrDunky14/Engram-Core) — C++23 spreading-activation graph engine (**22.9M triples/sec ingestion**, **100 ns 2-hop traversal**, **47 MB demand-paged RSS**, **1,000 Hz hybrid timer**).
@@ -52,7 +52,7 @@ Second-Year B.Tech IT undergraduate at SLRTCE (Mumbai), focused on low-level sys
 
 | Project | Focus & Architecture | Validated Performance / Impact |
 | :--- | :--- | :--- |
-| [**MYELIN-SR**](https://github.com/MrDunky14/MYELIN-SR) | Real-time 2× Super-Resolution engine in DirectX 12 (HLSL SM 6.2). 1.58-bit ternary addition-only vs. native FP16 (`HFMA2`) roofline analysis. | **8.60 ms (116.3 FPS)** at 1080p, **16.00 ms (62.5 FPS)** at 1440p (RTX 5050; Turing profiling underway). Exact 1-ULP PyTorch parity. |
+| [**MYELIN-SR**](https://github.com/MrDunky14/MYELIN-SR) | Real-time 2× Super-Resolution engine in DirectX 12 (HLSL SM 6.2). 1.58-bit ternary addition-only vs. native FP16 (`HFMA2`) roofline analysis. | **8.60 ms (116.3 FPS)** at 1080p, **16.00 ms (62.5 FPS)** at 1440p (RTX 5050 Laptop GPU). Exact 1-ULP PyTorch parity. |
 | [**Engram-Core**](https://github.com/MrDunky14/Engram-Core) | Spreading-activation graph store & real-time edge runtime in C++23. Lock-free Treiber neurogenesis, reader-quiesced draining (`std::shared_mutex`), seqlock snapshots, and 1,000 Hz hybrid timer. | **22.9M triples/s ingest**, **100 ns 2-hop traversal** (7.0× faster than SQLite), **47 MB** demand-paged VirtualAlloc RSS, 0 torn invariants over 76M+ ops. |
 | [**SREBench**](https://github.com/MrDunky14/SREBench) | OpenEnv benchmark for autonomous incident triage across a 6-service microservice DAG. Fast stochastic state-machine simulator with anti-exploit reward hardening (shotgun restart penalties, causal investigation gates). | **1,000+ eps/s**, 22/22 pytest suite, verified baseline receipts across 1,950 episodes (Random 20.2% vs. Heuristic 97.7% vs. Oracle 100%). Finalist — Meta × Hugging Face × Scaler OpenEnv Hackathon. |
 | [**FP-SAN**](https://github.com/MrDunky14/FP-SAN) | Fixed-Point Spiking Asynchronous Network for low-power neuromorphic edge deployments. 1.58-bit ternary architecture solving catastrophic forgetting. | **91.85% retention**, zero floating-point multiplication in compute path, ultra-compact 0.08 MB footprint. |
